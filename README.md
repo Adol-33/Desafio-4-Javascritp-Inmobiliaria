@@ -2,7 +2,7 @@
 
 ---
 
-[Link del desafio](https://adol-33.github.io/Desafio-4-Javascritp-Inmobiliaria/p_alquiler.html)
+[Link del desafio](https://adol-33.github.io/Desafio-4-Javascritp-Inmobiliaria/index.html)
 
 ## Descripcion
 
